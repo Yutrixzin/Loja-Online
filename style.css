@@ -1,0 +1,196 @@
+body {
+     background:#ffffff;
+
+}
+
+header {
+     text-align:center;
+     background:#a70606;
+     color:#070706;
+     padding:20px 20px;
+}
+
+.título-gamer {
+     color:#ffe600;
+     background:#000000;
+     text-align:center;
+     margin:10px;
+     
+
+
+}
+
+.título-camisa {
+     color:rgb(11, 142, 146);
+     text-align:center;
+     background:#000;
+
+}
+
+.preco {
+     color:rgb(11, 125, 145);
+}
+
+nav a {
+     display:flex;
+     color:rgb(29, 68, 175);
+     text-decoration:none;
+     font-size:30px;
+     gap:40px;
+
+}
+
+nav {
+     display:flex;
+     text-align:center;
+     gap:1000px;
+
+}
+
+
+
+
+.produtos {
+     display:flex;
+     gap:90px;
+     align-items:center;
+     border:2px solid #ffffff;
+     transition:0.3s;
+
+
+
+}
+
+.produto {
+width:200px;
+transform:scale(1.05);
+transition:0.3s;
+cursor:pointer;
+
+
+
+}
+
+
+.input {
+     text-align:center;
+     align-items:center;
+     width:300px;
+     border:2px solid #000000; 
+     border-radius:30px;
+     height:25px;
+
+    
+
+}
+
+.pesquisa {
+     justify-content:center;
+     width:90px;
+     color:rgb(253, 252, 252);
+     background:#04027c;
+     border:1px solid #c7ca10;
+     cursor:pointer;
+
+}
+
+
+.produto img {
+    width:70%;
+    border-radius:20px;
+    
+}
+
+
+.imagem-real  {
+     width:10%;
+
+}
+
+
+.button  {
+     background:#eeff00;
+     color:rgb(0, 0, 0);
+     border-radius:50px;
+     cursor:pointer;
+}
+
+.button:hover {
+transform:scale(1.05);
+
+}
+
+
+.button.h1 {
+background:#36b90e;
+color:rgb(0, 0, 0);
+gap:20px;
+
+
+}
+
+.acoes-produto {
+display:flex;
+gap:10px;
+align-items:center;
+
+}
+
+form {
+     display:flex;
+     justify-content:Center;
+     gap:30px;
+     
+}
+
+
+/* RESPONSIVIDADE PARA CELULARES */
+@media (max-width: 600px) {
+
+    nav {
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+
+    .produtos {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .produto {
+        width: 42%;
+        transform: none;
+    }
+
+    .input {
+        width: 100%;
+        max-width: 300px;
+        box-sizing: border-box;
+    }
+
+    form {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .acoes-produto {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .button {
+        padding: 8px 12px;
+    }
+
+    header {
+        padding: 15px 10px;
+    }
+
+}

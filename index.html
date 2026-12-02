@@ -1,0 +1,278 @@
+<!DOCTYPE html>  
+<html lang="pt-br"> 
+<head> 
+<meta charset="UTF-8"> 
+<title>loja.online.com</title> 
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<link rel="stylesheet" href="style.css"> 
+</head>
+<body> //
+
+
+<header>
+         <h1>Loja online</h1>
+</header> 
+<nav>
+        <a href="#">contato</a>
+        <a href="#">Promoções</a>
+
+</nav>        
+
+   <form id = "form-pesquisa">
+         <input id = "pesquisa" class="input" type="text" placeholder="O que você procura?">
+<button class="pesquisa">
+       pesquisar
+</button>
+</form>
+
+
+<ul id="lista-carrinho"></ul>
+
+<p id="total">Total: R$ 0,00 </p>
+
+<p id="mensagem"></p>
+ 
+
+<section class="título-gamer">
+<h1>Para Gamers👇</h1>
+</section>
+
+<section class="produtos grupo-gamer">
+
+ <div class="acoes-produto">
+<div class="produto">
+         <img src="imagens/fonegamer.jpg" alt="Fone Gamer">
+         <h2>Fone Gamer</h2>
+         <p class="preco">R$ 99,00</p>
+         <button class="button"
+         onclick="guardarProduto('Fone Gamer', event)">
+               Guardar
+</button>
+
+<button class="button h1"
+onclick="comprarProduto('Fone Gamer', event)">
+          Comprar
+</button>
+</div>
+</div>
+
+<div class="acoes-produto">
+
+<div class="produto">
+         <img src="imagens/gabinete.jpg" alt="gabinete">
+         <h2>Gabinete</h2>
+         <p class="preco">R$ 155,00</p>
+         <button class="button"
+        onclick="guardarProduto('Gabinete', event)">
+               Guardar
+        </button>
+
+<button class="button h1"
+onclick="comprarPoroduto('Gabinete', event)">
+          Comprar
+</div>
+</div>
+
+<div class="acoes-produto">
+<div class="produto">
+         <img src="imagens/cadeiragamer.jpg" alt="Gamer Cadeira">
+         <h2>Cadeira Gamer</h2>
+         <p class="preco">R$ 100,00</p>
+         <button class="button" 
+         onclick="guardarProduto('Cadeira Gamer', event)">
+               Guardar
+         </button>
+
+<button class="button h1"
+onclick="comprarProduto('Cadeira Gamer', event)">
+       Comprar
+</button>
+</div>
+</div>
+
+<div class="acoes-produto">
+<div class="produto">
+         <img src="imagens/ps5.jpg" alt="Playstation 5">
+         <h2>Playstation 5</h2>
+         <p class="preco">R$ 3.500,00</p>
+         <button class="button" 
+         onclick="guardarProduto('Playstation 5', event)">
+               Guardar 
+         </button>
+
+<button class="button h1"
+onclick="comprarProduto('Playstation 5', event)">
+       Comprar
+</button>
+
+</div>
+</div>
+
+<div class="acoes-produto">
+<div class="produto">
+         <img src="imagens/tecladogamer.jpg" alt="teclado Gamer">
+         <h2>Teclado Gamer</h2>
+         <p class="preco">R$ 70,00</p>
+         <button class="button"
+         onclick="guardarProduto('Teclado Gamer', event)">
+               Guardar
+         </button>
+
+<button class="button h1"
+onclick="comprarProduto('Teclado Gamer')">
+       Comprar
+</button>
+</div>
+</div>
+
+<div class="acoes-produto">
+<div class="produto">
+         <img src="imagens/xbox series s.jpg" alt="Xbox Series S">
+         <h2>Xbox Series S</h2>
+         <p class="preco">R$ 2.500,00</p>
+         <button class="button" 
+         onclick="guardarProduto('Xbox series s', event)">
+               Guardar
+         </button>
+
+<button class="button h1"
+onclick="comprarProduto('Xbox series s', event)">
+        Comprar
+</button>
+</div>
+</div>
+
+<div class="acoes-produto">
+<div class="produto">
+         <img src="imagens/xbox360.jpg" alt="Xbox 360">
+         <h2>Xbox 360</h2>
+         <p class="preco">R$ 900,00</p>
+         <button class="button"
+         onclick="guardarProduto('Xbox 360', event)">
+               Guardar
+         </button>
+
+<button class="button h1"
+onclick="comprarProduto('Xbox 360', event)">
+         Comprar
+</button>
+</div>
+</div>
+</section>
+
+<section class="título-camisa">
+<h1>Camisetas de times👇</h1>
+</section>
+
+<div class="acoes-produto">
+
+<div class="produtos grupo-camisa">
+       <div class="produto">
+       <img src="imagens/arsenal.jpg" alt="Arsenal Camisa">
+       <h2>Camisa do Arsenal</h2>
+       <p class="preco">R$ 200,00</p>
+       <button class="button" 
+       onclick="guardarProduto('Camiseta do Arsenal', event)">
+              Guardar
+      </button>
+
+<button class="button h1"
+onclick="comprarProduto('Camiseta do Arsenal', event)">
+        Comprar
+</button>
+
+</div>
+</div>
+
+<div class="acoes-produto">
+<div class="produto">
+       <img src="imagens/atleticomadrid.jpg" alt="Atlético de Madrid">
+       <h2>Camisa Atlético de Madrid</h2>
+       <p class="preco">R$ 222,00</p>
+       <button class="button" 
+       onclick="guardarProduto('Camiseta Atlético Madrid', event)">
+              Guardar
+      </button>
+
+
+<button class="button h1"
+onclick="ComprarProduto('Camiseta Atlético Madrid', event)">
+      Comprar
+</button>
+</div>
+</div>
+  
+
+<div class="secoes-produto">
+<div class="produto">
+        <img src="imagens/barcelona.jpg" alt="Camisa Barcelona">
+        <h2>Barcelona camisa</h2>
+        <p class="preco">R$ 300,00</p>
+        <button class="button" onclick="guardarProduto('Camisa Barcelona', event)">
+           Guardar
+      </button>
+
+<button class="button h1"
+onclick="comprarProduto('Camisa Barcelona', event)">
+          Comprar
+</button>
+
+</div>
+</div>
+
+
+<div class="secoes-produto">
+<div class="produto">
+         <img src="imagens/city.jpg" alt="Camisa City">
+         <h2>Camisa manchesterCity</h2>
+         <p class="preco">R$ 250,00</p>
+         <button class="button" onclick="guardarProduto('Camisa Manchester City', event)">
+             Guardar
+      </button>
+
+<button class="button h1"
+onclick="comprarProduto('Camisa Manchester City', event)">
+         Comprar
+</button>
+
+</div>
+</div>
+
+<div class="secoes-produto">
+<div class="produto">
+         <img src="imagens/psg.jpg" alt="Camisa do Psg">
+         <h2>Camisa do Psg</h2>
+         <p class="preco">R$ 275,00</p>
+         <button class="button" onclick="guardarProduto('Camisa Psg', event)">
+               Guardar
+      </button>
+
+<button class="button h1"
+onclick="comprarProduto('camisa psg', event)">
+       Comprar
+</button>
+</div>
+</div>
+
+<div class="secoes-produto">
+<div class="produto">
+         <img class="imagem-real" src="imagens/realmadrid.jpg" alt="Real Madrid">
+         <h2>Camisa do Real Madrid</h2>
+         <p class="preco">R$ 300,00</p>
+         <button class="button" onclick="guardarProduto('Camisa Real Madrid', event)">
+            Guardar
+      </button>
+
+<button class="button h1"
+onclick="comprarProduto('Camisa Real Madrid', event)">
+          Comprar
+</button>
+
+</div>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
